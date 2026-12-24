@@ -26,7 +26,7 @@
 | | | |
 |:---:|:---:|:---:|
 | <img src="assets/preview-1.png" width="280" alt="Hero with video background" /><br/>Hero with video background | <img src="assets/preview-2.png" width="280" alt="Our Dishes" /><br/>Our Dishes | <img src="assets/preview-3.png" width="280" alt="About Us" /><br/>About Us |
-| <img src="assets/preview-4.png" width="280" alt="Our Mission" /><br/>Our Mission (sticky video) | <img src="assets/preview-5.png" width="280" alt="Our Expertise" /><br/>Our Expertise | <img src="assets/preview-6.png" width="280" alt="Customer review" /><br/>Customer review |
+| <img src="assets/preview-4.png" width="280" alt="Our Mission" /><br/>Our Mission (scroll-animated video) | <img src="assets/preview-5.png" width="280" alt="Our Expertise" /><br/>Our Expertise | <img src="assets/preview-6.png" width="280" alt="Customer review" /><br/>Customer review |
 
 ## About
 
@@ -43,7 +43,7 @@ hosted anywhere cheaply and loads quickly on phones.
 - **Navigation**: fixed, blurred navbar with smooth scrolling to every section and a mobile menu.
 - **Our Dishes**: a grid of 10 dish cards with responsive images and a hover zoom.
 - **About Us**: the restaurant's story with scroll-triggered text animation.
-- **Our Mission**: a sticky video with a scroll-driven parallax and fade overlay.
+- **Our Mission**: a tall video that scales and fades on scroll, with parallax text.
 - **Our Expertise**: a numbered list of cuisines (Italian, Japanese, Indian).
 - **Review**: a featured customer testimonial plus a strip of customer photos.
 - **Contact**: address, WhatsApp and Grab details, with social links in the footer.
